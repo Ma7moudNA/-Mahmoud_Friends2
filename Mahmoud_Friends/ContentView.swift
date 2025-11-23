@@ -44,12 +44,20 @@ struct ContentView: View {
                 }
             }
             .navigationTitle("Add Friend")
+            .toolbar {
+                ToolbarItem(placement: .navigationBarTrailing) {
+                    NavigationLink("Friends List") {
+                        FriendsListView()
+                    }
+                }
+            }
             .alert(alertTitle, isPresented: $showAlert) {
                 Button("OK", role: .cancel) {}
             } message: {
                 Text(alertMessage)
             }
         }
+
     }
     
     private func addFriendTapped() {
