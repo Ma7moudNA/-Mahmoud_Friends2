@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		5A4314852ED3BCA700A07257 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 5A4314842ED3BCA700A07257 /* GoogleService-Info.plist */; };
 		5A4314882ED3BF1200A07257 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5A4314872ED3BF1200A07257 /* FirebaseCore */; };
+		5A4314902ED3C49400A07257 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 5A43148F2ED3C49400A07257 /* FirebaseFirestore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -30,6 +31,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5A4314882ED3BF1200A07257 /* FirebaseCore in Frameworks */,
+				5A4314902ED3C49400A07257 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -74,6 +76,7 @@
 			name = Mahmoud_Friends;
 			packageProductDependencies = (
 				5A4314872ED3BF1200A07257 /* FirebaseCore */,
+				5A43148F2ED3C49400A07257 /* FirebaseFirestore */,
 			);
 			productName = Mahmoud_Friends;
 			productReference = 5A4314762ED3BA0C00A07257 /* Mahmoud_Friends.app */;
@@ -350,6 +353,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 5A4314862ED3BD9200A07257 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseCore;
+		};
+		5A43148F2ED3C49400A07257 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5A4314862ED3BD9200A07257 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
