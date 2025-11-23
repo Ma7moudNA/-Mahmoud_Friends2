@@ -17,22 +17,9 @@
 		5A4314842ED3BCA700A07257 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		5A43149E2ED3C76D00A07257 /* Exceptions for "Mahmoud_Friends" folder in "Mahmoud_Friends" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				"Mahmoud-Friends-Info.plist",
-			);
-			target = 5A4314752ED3BA0B00A07257 /* Mahmoud_Friends */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		5A4314782ED3BA0C00A07257 /* Mahmoud_Friends */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				5A43149E2ED3C76D00A07257 /* Exceptions for "Mahmoud_Friends" folder in "Mahmoud_Friends" target */,
-			);
 			path = Mahmoud_Friends;
 			sourceTree = "<group>";
 		};
